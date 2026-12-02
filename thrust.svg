@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="70%">
+      <stop offset="0%" stop-color="#16384A"/>
+      <stop offset="100%" stop-color="#08141C"/>
+    </radialGradient>
+    <linearGradient id="tree" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5FE39A"/>
+      <stop offset="100%" stop-color="#1FA463"/>
+    </linearGradient>
+    <linearGradient id="flame" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFD35A"/>
+      <stop offset="55%" stop-color="#FF8A1F"/>
+      <stop offset="100%" stop-color="#FF4D1A" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <circle cx="256" cy="256" r="256" fill="url(#bg)"/>
+  <circle cx="256" cy="256" r="236" fill="none" stroke="#2A5468" stroke-width="4"/>
+  <!-- flame (thrust) -->
+  <path d="M256 470 C226 430 214 400 222 366 L290 366 C298 400 286 430 256 470 Z" fill="url(#flame)"/>
+  <path d="M256 440 C244 418 240 398 244 372 L268 372 C272 398 268 418 256 440 Z" fill="#FFF1C2" opacity="0.9"/>
+  <!-- pine tree as a rocket: three stacked tiers -->
+  <path d="M256 62 L322 168 L286 168 L346 258 L304 258 L370 362 L142 362 L208 258 L166 258 L226 168 L190 168 Z" fill="url(#tree)"/>
+  <!-- window / highlight -->
+  <circle cx="256" cy="214" r="22" fill="#08141C" stroke="#BFF7D6" stroke-width="6"/>
+  <path d="M256 62 L322 168 L300 168 Z" fill="#FFFFFF" opacity="0.18"/>
+</svg>

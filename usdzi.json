@@ -1,0 +1,7 @@
+{
+  "name": "USDZI",
+  "symbol": "USDZI",
+  "description": "USDZI is the settlement token of the Pinethrust group, used to buy THRUST. 1 USDZI = $1 within Pinethrust; issued and redeemed by Pinethrust. Some units may be issued before payment (credit).",
+  "image": "https://raw.githubusercontent.com/anthonypetrov71-hash/pinethrust-assets/main/usdzi.png",
+  "external_url": "https://REPLACE-WITH-YOUR-SITE"
+}
